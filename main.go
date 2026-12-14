@@ -5,17 +5,16 @@ package main
 */
 
 import (
+	"data-structures-algorithms-golang/binarySearch"
 	"fmt"
 )
 
 func main() {
 
-	fmt.Println("Hello World")
+	arr := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-	num := 18
+	searchRes := binarySearch.BinarySearch(0, len(arr)-1, arr, 11)
 
-	fmt.Println(num % 10)
-
-	fmt.Printf("x is %T\n", num / 10)
+	fmt.Println(searchRes)
 
 }
