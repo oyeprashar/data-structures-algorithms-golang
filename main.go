@@ -20,6 +20,10 @@ func main() {
 	g.AddNode(2, 4)
 
 	fmt.Println(graph.Bfs(0, g))
+	dfsOrdering := []int{}
+	graph.Dfs(0, g.Adj,  make(map[int]struct{}, 0), &dfsOrdering)
+	fmt.Println(dfsOrdering)
+
 
 
 }
