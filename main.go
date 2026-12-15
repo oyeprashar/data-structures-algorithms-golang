@@ -1,20 +1,26 @@
 package main
 
-import "fmt"
+import (
+	"data-structures-algorithms-golang/graph"
+	"fmt"
+)
 
 /*
 	using this file as a playground
 */
 
-type Node struct {
-
-	Data int
-	Left Node
-	Right Node
-
-}
-
 func main() {
 
-	fmt.Println("Hello world")
+	g := graph.NewGraph(5)
+
+	g.AddNode(0, 1)
+	g.AddNode(0, 2)
+	g.AddNode(1, 2)
+	g.AddNode(2, 3)
+	g.AddNode(2, 4)
+
+	fmt.Println(graph.Bfs(0, g))
+
+
 }
+
