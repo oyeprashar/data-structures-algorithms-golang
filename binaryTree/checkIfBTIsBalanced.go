@@ -1,4 +1,4 @@
-package binarySearchTree
+package binaryTree
 
 /**
  * Definition for a binary tree node.
@@ -9,9 +9,12 @@ package binarySearchTree
  * }
  */
 
-import "math"
+import (
+	"data-structures-algorithms-golang/binarySearchTree"
+	"math"
+)
 
-func isbalanceddHelper(root *TreeNode, res *bool) int {
+func isbalanceddHelper(root *binarySearchTree.TreeNode, res *bool) int {
 
 	if root == nil {
 		return 0
@@ -28,7 +31,7 @@ func isbalanceddHelper(root *TreeNode, res *bool) int {
 
 }
 
-func isBalanced(root *TreeNode) bool {
+func isBalanced(root *binarySearchTree.TreeNode) bool {
 
 	res := true
 	isbalanceddHelper(root, &res)
