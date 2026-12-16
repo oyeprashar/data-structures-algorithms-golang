@@ -1,5 +1,10 @@
 package main
 
+import (
+	"data-structures-algorithms-golang/dynamicProgramming"
+	"fmt"
+)
+
 /*
 	using this file as a playground
 */
@@ -21,5 +26,9 @@ func main() {
 	//
 
 	//vi := make(map[])
+
+	fmt.Println(dynamicProgramming.Knapsack01(4, []int{1, 2, 3}, []int{4, 5, 1}))
+	fmt.Println(dynamicProgramming.Knapsack01(3, []int{1, 2, 3}, []int{4, 5, 6}))
+	fmt.Println(dynamicProgramming.Knapsack01(5, []int{10, 40, 30, 50}, []int{5, 4, 2, 3}))
 
 }
