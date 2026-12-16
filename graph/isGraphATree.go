@@ -34,14 +34,14 @@ func detectCycleUndirected(currNode int, adj [][]int, visited map[int]struct{}, 
 
 }
 
-func dfs(currNode int, visited map[int]struct{}, adj [][]int) {
+func dfs2(currNode int, visited map[int]struct{}, adj [][]int) {
 
 	visited[currNode] = struct{}{}
 
 	for _, nbr := range adj[currNode] {
 
 		if _, isVisited := visited[nbr]; !isVisited {
-			dfs(nbr, visited, adj)
+			dfs2(nbr, visited, adj)
 		}
 	}
 }
@@ -74,7 +74,7 @@ func validTree(n int, edges [][]int) bool {
 	for i := range n {
 		if _, isVisited := visited[i]; !isVisited {
 			componentCount++
-			dfs(i, visited, adj)
+			dfs2(i, visited, adj)
 
 		}
 
