@@ -27,7 +27,9 @@ func main() {
 
 	//vi := make(map[])
 
-	fmt.Println(dynamicProgramming.IsEqualSumPartitionPossible([]int{1, 5, 11, 5}))
-	fmt.Println(dynamicProgramming.IsEqualSumPartitionPossible([]int{1, 3, 5}))
+	fmt.Println(dynamicProgramming.MinCoins([]int{25, 10, 5}, 30))
+	fmt.Println(dynamicProgramming.MinCoins([]int{9, 6, 5, 1}, 19))
+	fmt.Println(dynamicProgramming.MinCoins([]int{5, 1}, 0))
+	fmt.Println(dynamicProgramming.MinCoins([]int{4, 6, 2}, 5))
 
 }
