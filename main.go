@@ -27,8 +27,7 @@ func main() {
 
 	//vi := make(map[])
 
-	fmt.Println(dynamicProgramming.Knapsack01(4, []int{1, 2, 3}, []int{4, 5, 1}))
-	fmt.Println(dynamicProgramming.Knapsack01(3, []int{1, 2, 3}, []int{4, 5, 6}))
-	fmt.Println(dynamicProgramming.Knapsack01(5, []int{10, 40, 30, 50}, []int{5, 4, 2, 3}))
+	fmt.Println(dynamicProgramming.IsEqualSumPartitionPossible([]int{1, 5, 11, 5}))
+	fmt.Println(dynamicProgramming.IsEqualSumPartitionPossible([]int{1, 3, 5}))
 
 }
