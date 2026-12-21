@@ -10,6 +10,7 @@ func (h MinHeap) Less(i, j int) bool {
 	return h[i] < h[j]
 }
 
+// topValue : this is not an interface func, this is what we defined
 func (h MinHeap) topValue() int {
 	return h[0]
 }
