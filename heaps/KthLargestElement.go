@@ -4,7 +4,7 @@ import "container/heap"
 
 func findKthLargest(nums []int, k int) int {
 
-	minHeap := &MinHeap{}
+	minHeap := &MinHeap2{}
 
 	for i := 0; i < k; i++ {
 		heap.Push(minHeap, nums[i])
